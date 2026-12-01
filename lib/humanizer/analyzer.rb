@@ -297,7 +297,7 @@ module Humanizer
 
     def format_json(result)
       require "json"
-      JSON.pretty_generate(result.to_h)
+      JSON.pretty_generate(Report.json_safe(result.to_h))
     end
 
     def burstiness_label(b)

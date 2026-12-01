@@ -1,0 +1,3 @@
+The parser swallows that error. Then the scheduler thinks the job worked, and the queue wants a fresh token. The approach we chose is slow. The state you set was lost. The test I added passes, so the build I started can finish.
+
+Please footnote it and roadmap this for next quarter. We should calendar a review once the cache recovers.

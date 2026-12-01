@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- `Humanizer::Report`: JSON-ready reports (`score_report`, `suggestion_report`, `text_stats`, `autofix`) with input checks and stable error codes, equal to the CLI's `--json` output
+- Fix: `--json` of `analyze`, `humanize` and `suggest` printed `stats` as a Ruby inspect string; it is now an object
+- `gxb-api/`: the GXB API service specification, manifest and parity tests against the CLI (not part of the gem)
+
 ## 0.2.0 (2026-10-22)
 
 - Three new detectors from Clark, Martin & Mahowald (2026, arXiv:2610.29162): inanimate subject with animate verb (30), reduced object relative clauses (31, only at 3+ hits), ad hoc denominal verbs (32)

@@ -347,7 +347,7 @@ when "humanize"
   result = Humanizer.humanize(text, autofix: !!flags[:autofix], verbose: !!flags[:verbose])
   if flags[:json]
     require "json"
-    puts JSON.pretty_generate(result)
+    puts JSON.pretty_generate(Humanizer::Report.json_safe(result))
   else
     # Simple formatted output
     puts format_grouped_suggestions(result)
@@ -369,7 +369,7 @@ when "suggest"
   result = Humanizer.humanize(text, verbose: !!flags[:verbose])
   if flags[:json]
     require "json"
-    puts JSON.pretty_generate(result)
+    puts JSON.pretty_generate(Humanizer::Report.json_safe(result))
   else
     puts format_grouped_suggestions(result)
   end
@@ -378,7 +378,7 @@ when "stats"
   stats = Humanizer::Stats.compute(text)
   if flags[:json]
     require "json"
-    puts JSON.pretty_generate(stats.to_h)
+    puts JSON.pretty_generate(Humanizer::Report.json_safe(stats.to_h))
   else
     puts format_stats_report(stats)
   end
