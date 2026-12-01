@@ -89,7 +89,7 @@ Speed on this Mac: 200,000 characters take about 0.6 s (human text) to 1.4 s (AI
 
 `/gxb/access` (proposal): `eligible: true` for every active person Auth knows, with `class: internal` at first; `public` later if GXB wants it for clients.
 
-Before anything is built: the API manager's OK on option A, then Auth (audience `https://api.humanizer.gxb.vc`, exchange row for `gxb-api`, introspection caller) and the deploy.
+Before anything is built: the API manager's OK on option A, then Auth (audience `https://humanizer.gxb.vc`, exchange row for `gxb-api`, introspection caller) and the deploy.
 
 ## 7. Things found in the CLI (not changed here)
 
